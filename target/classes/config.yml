@@ -1,0 +1,35 @@
+magic:
+  meteor:
+    damage: 12
+    radius: 5
+    distance: 15
+    fire_ticks: 100
+    particle_density: 20
+    cooldown: 20000
+
+  thunder:
+    damage: 8
+    radius: 10
+    particle_density: 30
+    cooldown: 10000
+
+  waterball:
+    damage: 6
+    max_distance: 20
+    knockback: 1.2
+    cooldown: 3000
+
+  fireball:
+    damage: 7
+    max_distance: 20
+    fire_ticks: 80
+    cooldown: 3000
+
+  random_buff:
+    duration_seconds: 180
+    cooldown: 30000
+
+  heal:
+    heal_ratio: 0.3
+    radius: 10
+    cooldown: 15000

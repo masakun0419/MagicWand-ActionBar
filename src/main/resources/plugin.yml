@@ -1,0 +1,15 @@
+name: MagicWand
+main: com.masakun.magicwand.MagicWandPlugin
+version: 1.0.0
+api-version: '1.19'
+author: masakun
+
+commands:
+  givewand:
+    description: Give a magic wand.
+    usage: /givewand <magic|ALL> [player]
+    permission: magicwand.give
+
+permissions:
+  magicwand.give:
+    default: op
